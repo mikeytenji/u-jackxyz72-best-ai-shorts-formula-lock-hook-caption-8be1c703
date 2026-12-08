@@ -5,7 +5,7 @@ const ENTRY = "60s Shorts: HOOK 0-2s alarm 06:00 wallet moved: 'AI farmed overni
 
 const chars = [...ENTRY].length;
 if (chars < 1 || chars > 280) {
-  throw new Error("entry length out of range: " + chars);
+  throw new Error("entry length out of range (allowed 1-280): " + chars);
 }
 if (ENTRY.trim().length === 0) {
   throw new Error("entry is only whitespace");
